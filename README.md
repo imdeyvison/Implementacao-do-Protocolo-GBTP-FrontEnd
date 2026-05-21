@@ -15,6 +15,15 @@ A comunicação entre cliente e servidor acontece utilizando **WebSocket**.
 
 ---
 
+## 👤 Componentes
+
+Os seguintes membros fizeram parte do desenvolvimento dessa aplicação:
+
+- Deyvison Samuel Gomes do Nascimento
+- Paulo Henrique Sales Lima
+
+---
+
 # 📋 Pré-requisitos
 
 Antes de iniciar, é necessário ter instalado:
