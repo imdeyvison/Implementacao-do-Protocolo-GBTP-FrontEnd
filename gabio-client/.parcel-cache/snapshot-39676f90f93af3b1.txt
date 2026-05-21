@@ -1,0 +1,16 @@
+15
+109C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\dist\index.56de5928.js.map134238010966044225 0
+98C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\dist\index.html134238010965808855 0
+106C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\dist\index.2cdaf7bc.css134238010965808855 0
+110C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\dist\index.2cdaf7bc.css.map134238010966044225 0
+105C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\dist\index.56de5928.js134238010965878830 0
+116C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\dist\gabio-client.59712999.js.map134238010966054231 0
+112C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\dist\gabio-client.59712999.js134238010965878830 0
+87C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\dist134238010966134214 1
+100C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\package-lock.json134237933160168181 0
+95C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\package.json134237924715701436 0
+86C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\src134238007883233609 1
+96C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\tsconfig.json134238006380905523 0
+96C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\src\client.ts134237924715726678 0
+97C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\src\index.html134237924715736725 0
+96C:\Users\VIP\Documents\GitHub\Implementacao-do-Protocolo-GBT-FrontEnd\gabio-client\src\style.css134237924715756741 0
